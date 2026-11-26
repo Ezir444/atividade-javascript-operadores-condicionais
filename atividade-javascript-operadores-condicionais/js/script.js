@@ -161,7 +161,11 @@ console.log("--- Atividade 4: Operador Ternário & Módulo ---");
 // TODO: Escreva seu código da Atividade 4 abaixo:
 const numero = 18;
 let tipoNumero = numero % 2 === 0 ? "PAR" : "ÌMPAR";
-console.log(tipoNumero)
+console.log(`O número ${numero} é classificado como ${tipoNumero}.`)
+
+const quantidadeEstoque = 0;
+let avisoEstoque = quantidadeEstoque > 0 ? "✅ Em Estoque" : "❌ Esgotado";
+console.log(`Disponibilidade do Produto: ${avisoEstoque}`)
 
 
 
