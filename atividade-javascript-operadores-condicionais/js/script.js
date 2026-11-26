@@ -28,7 +28,7 @@ console.log("=== INÍCIO DA ATIVIDADE 20: OPERADORES E CONDICIONAIS ===");
 console.log("--- Atividade 1: Desconto Progressivo ---");
 
 // TODO: Escreva seu código da Atividade 1 abaixo:
-const valorCompra = 250.00;
+let valorCompra = 250.00;
 let porcentagemDesconto = 0;
 let valorDesconto = null;
 let valorFinal = null;
@@ -47,11 +47,11 @@ else if (valorCompra >= 100.01) {
 }
 else {
     porcentagemDesconto = 0;
-    console.log(`Compra: R$ ${valorCompra} | Desconto: R$ ${valorDesconto = 0} | Total a Pagar: R$ ${valorFinal = valorCompra}`)
+    console.log(`Compra: R$ ${valorCompra} | Desconto: R$ ${valorDesconto = 0} | Total a Pagar: R$ ${valorFinal = valorCompra}, Não recebeu desconto.`)
 }
 
 
-console.log(valorDesconto)
+
 
 
 
@@ -78,7 +78,22 @@ console.log(valorDesconto)
 console.log("--- Atividade 2: Validador de Acesso ---");
 
 // TODO: Escreva seu código da Atividade 2 abaixo:
+    const usuarioLogado = true;
+    const idadeUsuario = 20;
+    const perfilUsuario = "ADMIN";
 
+    let tokenDigitado = "123";
+    let tokenValido = 123;
+
+    let validacaoToken = tokenDigitado === tokenValido;
+    let temPermissao = (perfilUsuario === "ADMIN") || (perfilUsuario === "GERENTE")
+    if (usuarioLogado === true && idadeUsuario >= 18 && temPermissao) {
+        console.log("🔓 Acesso Autorizado ao Painel Administrativo!")
+    }
+    else {
+        console.log("🔒 Acesso Negado: Credenciais ou idade insuficientes.")
+    }
+    console.log(`token válido: ${validacaoToken}`)
 
 
 
@@ -102,7 +117,23 @@ console.log("--- Atividade 2: Validador de Acesso ---");
 console.log("--- Atividade 3: Rastreamento com Switch ---");
 
 // TODO: Escreva seu código da Atividade 3 abaixo:
-
+const statusPedido = "ENVIADO";
+switch (statusPedido) {
+    case "CRIADO":
+        console.log("📝 Pedido recebido! Aguardando confirmação de pagamento.");
+        break;
+    case "PAGO":
+        console.log("💳 Pagamento confirmado! Produto sendo embalado.");
+        break;
+    case "ENVIADO": 
+        console.log("🚚 Pedido em transporte! A caminho do seu endereço.");
+        break;
+    case "ENTREGUE":
+        console.log("📦 Pedido entregue com sucesso! Aproveite sua compra.");
+        break;
+    default:
+        console.log("❓ Status desconhecido. Por favor, contate o suporte.")
+}       
 
 
 
@@ -128,7 +159,9 @@ console.log("--- Atividade 3: Rastreamento com Switch ---");
 console.log("--- Atividade 4: Operador Ternário & Módulo ---");
 
 // TODO: Escreva seu código da Atividade 4 abaixo:
-
+const numero = 18;
+let tipoNumero = numero % 2 === 0 ? "PAR" : "ÌMPAR";
+console.log(tipoNumero)
 
 
 
